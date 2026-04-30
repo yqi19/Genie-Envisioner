@@ -1,0 +1,72 @@
+{
+  "os": "Linux-5.10.134-16.3.al8.x86_64-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.4",
+  "startedAt": "2026-04-15T21:20:30.664469Z",
+  "args": [
+    "--config_file",
+    "configs/ltx_model/policy_model_lerobot.yaml"
+  ],
+  "program": "/workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "git": {
+    "remote": "https://github.com/AgibotTech/Genie-Envisioner.git",
+    "commit": "d54425c4d0ba9d56b33adc4bfe5e5187e5335603"
+  },
+  "email": "yuqi0166@outlook.com",
+  "root": "/workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner",
+  "host": "cnwlc-h800-p01343",
+  "executable": "/root/miniconda3/envs/genie_envisioner/bin/python3.10",
+  "cpu_count": 96,
+  "cpu_count_logical": 192,
+  "gpu": "NVIDIA H800",
+  "gpu_count": 4,
+  "disk": {
+    "/": {
+      "total": "3779302981632",
+      "used": "1852253270016"
+    }
+  },
+  "memory": {
+    "total": "2163596464128"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-7181ba37-1ad1-0add-8247-def7f5c25cd3"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-af76875c-2a94-2aac-4700-50e551f56a16"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-75f901ff-3a91-8da3-4b43-bba4ece53cd5"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-124613a4-5c5b-e1f7-0999-9b1db27dc8ca"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "slurm": {
+    "gpus_per_node": "4",
+    "gtids": "0",
+    "job_id": "20810015",
+    "job_num_nodes": "1",
+    "step_num_nodes": "1"
+  },
+  "writerId": "g3pegddcmcxytttna7l8bpbudebfn092"
+}

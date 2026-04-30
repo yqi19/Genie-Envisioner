@@ -1,0 +1,329 @@
+_wandb:
+    value:
+        cli_version: 0.26.0
+        e:
+            l3qqlj9ozddgxvix586m686fhtprrpqh:
+                args:
+                    - --config_file
+                    - configs/ltx_model/policy_model_lerobot.yaml
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 96
+                cpu_count_logical: 192
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "3779302981632"
+                        used: "1319617130496"
+                email: yuqi0166@outlook.com
+                executable: /root/miniconda3/envs/genie_envisioner/bin/python3.10
+                git:
+                    commit: d54425c4d0ba9d56b33adc4bfe5e5187e5335603
+                    remote: https://github.com/AgibotTech/Genie-Envisioner.git
+                gpu: NVIDIA H800
+                gpu_count: 8
+                gpu_nvidia:
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-421a373b-902b-5937-ddf3-507fc83d83e4
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-d426c3fe-206b-6b7d-6d0a-a2229661fd3e
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-b42f854a-b942-4e17-9e51-417ecf48a48a
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-a2fd0e30-d897-1ae0-ecb5-fa18c2c097b1
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-aa59cb37-4be4-c79f-dc97-79e171c45d9b
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-5f265577-7b0a-2cc7-ab6b-8806971b9986
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-aade3cd3-99c9-5a4d-3224-2a8b07fd071e
+                    - architecture: Hopper
+                      cudaCores: 16896
+                      memoryTotal: "85520809984"
+                      name: NVIDIA H800
+                      uuid: GPU-910a2042-58aa-320f-2a8f-884ce88030ef
+                host: cnwlc-h800-p01257
+                memory:
+                    total: "2163599278080"
+                os: Linux-5.10.134-16.3.al8.x86_64-x86_64-with-glibc2.35
+                program: /workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner/main.py
+                python: CPython 3.10.4
+                root: /workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner
+                slurm:
+                    gpus_per_node: "8"
+                    gtids: "0"
+                    job_id: "20809999"
+                    job_num_nodes: "1"
+                    step_num_nodes: "1"
+                startedAt: "2026-04-16T00:10:32.235649Z"
+                writerId: l3qqlj9ozddgxvix586m686fhtprrpqh
+        m: []
+        python_version: 3.10.4
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 71
+                - 83
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 71
+                - 83
+            "3":
+                - 61
+            "4": 3.10.4
+            "5": 0.26.0
+            "6": 4.51.3
+            "12": 0.26.0
+            "13": linux-x86_64
+action_loss_scale:
+    value: 1
+add_state:
+    value: true
+allow_tf32:
+    value: false
+batch_size:
+    value: 8
+beta1:
+    value: 0.9
+beta2:
+    value: 0.95
+beta3:
+    value: 0.999
+caption_dropout_p:
+    value: 0.06
+data:
+    value:
+        train:
+            action_chunk: 27
+            action_key: action
+            action_space: joint
+            action_type: absolute
+            chunk: 9
+            data_roots:
+                - /root/workspace/demo/200/huggingface_data_video/verb_color/stair_f6
+            dataset_info_cache_path: /root/workspace/Genie-Envisioner/train_cache/verb_color_stair_f6.json
+            domains:
+                - verb_color_stair_f6
+            n_previous: 4
+            preprocess: resize
+            previous_pick_mode: random
+            random_crop: false
+            sample_n_frames: 80
+            sample_size:
+                - 192
+                - 256
+            stat_file: /root/workspace/Genie-Envisioner/stats/verb_color_stair_f6.json
+            state_key: observation.state
+            valid_cam:
+                - observation.images.base_camera
+                - observation.images.hand_camera
+        val:
+            action_chunk: 27
+            action_key: action
+            action_space: joint
+            action_type: absolute
+            chunk: 9
+            data_roots:
+                - /root/workspace/demo/200/huggingface_data_video/verb_color/stair_f6
+            dataset_info_cache_path: /root/workspace/Genie-Envisioner/train_cache/verb_color_stair_f6.json
+            domains:
+                - verb_color_stair_f6
+            n_previous: 4
+            preprocess: resize
+            previous_pick_mode: random
+            random_crop: false
+            sample_n_frames: 90
+            sample_size:
+                - 192
+                - 256
+            stat_file: /root/workspace/Genie-Envisioner/stats/verb_color_stair_f6.json
+            state_key: observation.state
+            valid_cam:
+                - observation.images.base_camera
+                - observation.images.hand_camera
+dataloader_num_workers:
+    value: 8
+deepspeed:
+    value:
+        bf16:
+            enabled: true
+        fp16:
+            enabled: false
+        gradient_clipping: 1
+        train_batch_size: 64
+        zero_optimization:
+            stage: 2
+diffusion_model:
+    value:
+        config:
+            action_attention_head_dim: 32
+            action_expert: true
+            action_in_channels: 8
+            action_num_attention_heads: 16
+            activation_fn: gelu-approximate
+            attention_bias: true
+            attention_head_dim: 64
+            attention_out_bias: true
+            caption_channels: 4096
+            cross_attention_dim: 2048
+            in_channels: 128
+            norm_elementwise_affine: false
+            norm_eps: 1e-06
+            num_attention_heads: 32
+            num_layers: 28
+            out_channels: 128
+            patch_size: 1
+            patch_size_t: 1
+            qk_norm: rms_norm_across_heads
+        model_path: deploy/deploy/genie_envisioner/GE_base_fast_v0.1.safetensors
+diffusion_model_class:
+    value: LTXVideoTransformer3DModel
+diffusion_model_class_path:
+    value: models/ltx_models/transformer_ltx_multiview.py
+diffusion_scheduler_class:
+    value: FlowMatchEulerDiscreteScheduler
+diffusion_scheduler_class_path:
+    value: diffusers
+enable_slicing:
+    value: true
+enable_tiling:
+    value: true
+epsilon:
+    value: 1e-08
+flow_logit_mean:
+    value: 0
+flow_logit_std:
+    value: 1
+flow_mode_scale:
+    value: 1.29
+flow_weighting_scheme:
+    value: none
+gradient_accumulation_steps:
+    value: 1
+gradient_checkpointing:
+    value: true
+is_i2v:
+    value: true
+load_weights:
+    value: true
+logging_dir:
+    value: logs
+lr:
+    value: 3e-05
+lr_num_cycles:
+    value: 1
+lr_power:
+    value: 1
+lr_scheduler:
+    value: constant_with_warmup
+lr_warmup_steps:
+    value: 1000
+max_grad_norm:
+    value: 1
+mixed_precision:
+    value: bf16
+model_name:
+    value: ltx_train
+nccl_timeout:
+    value: 600
+noise_to_first_frame:
+    value: 0.1
+noisy_video:
+    value: true
+num_inference_step:
+    value: 5
+optimizer:
+    value: adamw
+optimizer_8bit:
+    value: false
+optimizer_torchao:
+    value: false
+output_dir:
+    value: output_checkpoints
+pin_memory:
+    value: true
+pipeline_class:
+    value: CustomPipeline
+pipeline_class_path:
+    value: models/pipeline/custom_pipeline.py
+pixel_wise_timestep:
+    value: true
+pretrained_model_name_or_path:
+    value: deploy/deploy
+report_to:
+    value: wandb
+return_action:
+    value: true
+return_video:
+    value: false
+scale_lr:
+    value: false
+seed:
+    value: 42
+steps_to_log:
+    value: 20
+steps_to_save:
+    value: 8000
+steps_to_val:
+    value: 4000
+textenc_class:
+    value: T5EncoderModel
+textenc_class_path:
+    value: transformers
+tokenizer_class:
+    value: T5Tokenizer
+tokenizer_class_path:
+    value: transformers
+tracker_name:
+    value: verb_color_stair_f6
+train_data_class:
+    value: CustomLeRobotDataset
+train_data_class_path:
+    value: data/lerobot_like_dataset.py
+train_epochs:
+    value: 10000
+train_mode:
+    value: action_full
+train_steps:
+    value: 20000
+use_color_jitter:
+    value: true
+use_deepspeed:
+    value: true
+vae_class:
+    value: AutoencoderKLLTXVideo
+vae_class_path:
+    value: models/ltx_models/autoencoder_kl_ltx.py
+val_data_class:
+    value: CustomLeRobotDataset
+val_data_class_path:
+    value: data/lerobot_like_dataset.py
+weight_decay:
+    value: 1e-05

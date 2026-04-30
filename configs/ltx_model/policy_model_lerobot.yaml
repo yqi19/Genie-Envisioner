@@ -1,19 +1,19 @@
 model_name: 'ltx_train'
 is_i2v: True
-report_to: None
-tracker_name: ltx_trainer
+report_to: wandb
+tracker_name: verb_color_stair_f6
 
 logging_dir: logs
-output_dir: PATH_TO_SAVE_LOGS_AND_CHECKPOINTS
-pretrained_model_name_or_path: PATH_TO_PRETRAINED_WEIGHTS_OF_VAE_AND_TOKENIZER
+output_dir: output_checkpoints
+pretrained_model_name_or_path: deploy/deploy
 
-###
+### train and val data class path
 train_data_class_path: data/lerobot_like_dataset.py
 train_data_class: CustomLeRobotDataset
 val_data_class_path: data/lerobot_like_dataset.py
 val_data_class: CustomLeRobotDataset
 
-### 
+### tokenizer and vae class path
 tokenizer_class_path: transformers
 tokenizer_class: T5Tokenizer
 textenc_class_path: transformers
@@ -35,11 +35,11 @@ train_mode: 'action_full'
 action_loss_scale: 1.0
 
 # total training step is decided by the minimum of the below two
-train_steps: 1000000
-train_epochs: 10000
-steps_to_save: 2000
+train_steps: 20000
+train_epochs: 6000
+steps_to_save: 8000
 steps_to_log: 20
-steps_to_val: 2000
+steps_to_val: 4000
 
 mixed_precision: bf16
 allow_tf32: False
@@ -95,7 +95,7 @@ flow_mode_scale: 1.29
 pixel_wise_timestep: True
 
 diffusion_model:
-  model_path: PATH_TO_ANY_CHECKPOINT_SAFETENSOR
+  model_path: deploy/deploy/genie_envisioner/GE_base_fast_v0.1.safetensors
   config:
     activation_fn: gelu-approximate
     attention_bias: true
@@ -113,42 +113,58 @@ diffusion_model:
     patch_size_t: 1
     qk_norm: rms_norm_across_heads
     action_expert: true
-    action_in_channels: 14
+    # change the action in channels to 8
+    action_in_channels: 8
     action_num_attention_heads: 16
     action_attention_head_dim: 32
 
 data:
 ### more details can be found in data/utils/*_dataset.py
   train:
-    data_roots: ["path/to/aidea-world-lerobot"]
-    domains: ["agibotworld", ]
+   # change data folder path
+    data_roots: ["/root/workspace/demo/200/huggingface_data_video/verb_color/stair_f6"]
+    # change domains
+    domains: ["verb_color_stair_f6", ]
     sample_size: [192, 256]
-    sample_n_frames: 900
+    sample_n_frames: 80
     preprocess :  'resize'
-    valid_cam :  ['observation.images.top_head', 'observation.images.hand_left', 'observation.images.hand_right']
+    valid_cam :  ["observation.images.base_camera", "observation.images.hand_camera"]
     chunk: 9
-    action_chunk: 54
+    action_chunk: 27
+    # change action chunk from 54 to 27
     n_previous: 4
     previous_pick_mode: 'random'
     random_crop: False
-    dataset_info_cache_path: "path/to/save/dataset_meta_info_cache/train"
-    action_type: "delta"
+    # change dataset info cache path
+    dataset_info_cache_path: "/root/workspace/Genie-Envisioner/train_cache/verb_color_stair_f6.json"
+    # change action type
+    action_type: "absolute"
+    # change action space
     action_space: "joint"
+    action_key: "action"
+    state_key: "observation.state"
+    stat_file: "/root/workspace/Genie-Envisioner/stats/verb_color_stair_f6.json"
   val:
-    data_roots: ["path/to/aidea-world-lerobot"]
-    domains: ["agibotworld", ]
+    data_roots: ["/root/workspace/demo/200/huggingface_data_video/verb_color/stair_f6"]
+    # change domains
+    domains: ["verb_color_stair_f6", ]
     sample_size: [192, 256]
-    sample_n_frames: 900
+    sample_n_frames: 90
     preprocess :  'resize'
-    valid_cam :  ['observation.images.top_head', 'observation.images.hand_left', 'observation.images.hand_right']
+    valid_cam :  ["observation.images.base_camera", "observation.images.hand_camera"]
     chunk: 9
-    action_chunk: 54
+    action_chunk: 27
+    # change action chunk from 54 to 27
     n_previous: 4
     previous_pick_mode: 'random'
     random_crop: False
-    dataset_info_cache_path: "path/to/save/dataset_meta_info_cache/val"
-    action_type: "delta"
+    # change dataset info cache path
+    dataset_info_cache_path: "/root/workspace/Genie-Envisioner/train_cache/verb_color_stair_f6.json"
+    action_type: "absolute"
     action_space: "joint"
+    action_key: "action"
+    state_key: "observation.state"
+    stat_file: "/root/workspace/Genie-Envisioner/stats/verb_color_stair_f6.json"
 
 use_color_jitter: true
 num_inference_step: 5

@@ -1,0 +1,72 @@
+{
+  "os": "Linux-5.10.134-16.3.al8.x86_64-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.4",
+  "startedAt": "2026-04-16T04:11:29.233338Z",
+  "args": [
+    "--config_file",
+    "configs/ltx_model/policy_model_lerobot1.yaml"
+  ],
+  "program": "/workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "git": {
+    "remote": "https://github.com/AgibotTech/Genie-Envisioner.git",
+    "commit": "d54425c4d0ba9d56b33adc4bfe5e5187e5335603"
+  },
+  "email": "yuqi0166@outlook.com",
+  "root": "/workspace/yu.qi@xiaopeng.com/workspace/Genie-Envisioner",
+  "host": "cnwlc-h800-p01436",
+  "executable": "/root/miniconda3/envs/genie_envisioner/bin/python3.10",
+  "cpu_count": 96,
+  "cpu_count_logical": 192,
+  "gpu": "NVIDIA H800",
+  "gpu_count": 4,
+  "disk": {
+    "/": {
+      "total": "3779302981632",
+      "used": "1871064018944"
+    }
+  },
+  "memory": {
+    "total": "2163599491072"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-16cc0c4e-86ee-ae97-0ff6-2dd250c53f70"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-12e7a211-3078-a6dd-1a2c-65117cf67011"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-627a6d14-2908-fdee-724e-281390c049f8"
+    },
+    {
+      "name": "NVIDIA H800",
+      "memoryTotal": "85520809984",
+      "cudaCores": 16896,
+      "architecture": "Hopper",
+      "uuid": "GPU-5663d405-41f6-0744-78c6-c52b933f7043"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "slurm": {
+    "gpus_per_node": "4",
+    "gtids": "0",
+    "job_id": "21008755",
+    "job_num_nodes": "1",
+    "step_num_nodes": "1"
+  },
+  "writerId": "jo0f9gicgp8ug1k9gj8xu5uxixgcvdo0"
+}

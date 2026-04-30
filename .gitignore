@@ -19,6 +19,7 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+deploy/
 
 # PyInstaller
 #  Usually these files are written by a python script from a template
@@ -173,5 +174,6 @@ valid/*
 # custom_configs/
 logs/
 output/
+output_checkpoints/
 evaluation_results/
 evaluation_results/*

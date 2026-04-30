@@ -141,10 +141,10 @@ class CustomLeRobotDataset(Dataset):
 
                 print(f"Loading {_domain_name} data from {_data_root}")
                 
-                # into the meta folder
-                meta_folder = os.path.join(_data_root, _domain_name, "meta")
-                data_folder = os.path.join(_data_root, _domain_name, "data")
-                video_folder = os.path.join(_data_root, _domain_name, "videos")
+                # data_root is the dataset root; domain name is only used as a statistics key.
+                meta_folder = os.path.join(_data_root, "meta")
+                data_folder = os.path.join(_data_root, "data")
+                video_folder = os.path.join(_data_root, "videos")
                 
                 tasks_jsonl = os.path.join(meta_folder, "tasks.jsonl")
                 task_index_task_str = load_jsonl(tasks_jsonl)
