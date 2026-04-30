@@ -177,3 +177,4 @@ output/
 output_checkpoints/
 evaluation_results/
 evaluation_results/*
+wandb
